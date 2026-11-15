@@ -8,6 +8,10 @@ async function bootstrap() {
     AppModule,
   );
 
+  app.enableShutdownHooks();
+
+  app.enableCors();
+
   app.useStaticAssets(join(import.meta.dirname, '..', 'public'));
   app.setBaseViewsDir(join(import.meta.dirname, '..', 'views'));
   app.setViewEngine('ejs');
